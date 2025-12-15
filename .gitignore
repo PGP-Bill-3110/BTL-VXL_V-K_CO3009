@@ -1,0 +1,24 @@
+# --- Build Artifacts ---
+Debug/
+Release/
+bin/
+build/
+
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+
+# --- Proteus Backup & Temporary Files ---
+*.pdsbak
+Backup Of *
+Last Loaded *
+
+# --- IDE Settings  ---
+.settings/
+.metadata/
+
+MCU_Assign_proteus.pdsprj.ASUS.tntam.workspace
+MCU_Assign_proteus.pdsprj.LAPTOP-DHS056N6.LENOVO.workspace
